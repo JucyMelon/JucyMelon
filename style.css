@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.app-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+#timer-display {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+#options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #e0e0e0;
+}
+
+/* Exam-style selection: Just highlight blue when selected */
+.option-btn.selected { 
+    background-color: #007bff; 
+    color: white; 
+    border-color: #007bff;
+}
+
+.navigation-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#prev-btn, #next-btn, #submit-btn, #restart-btn {
+    background-color: #333;
+    color: white;
+    border: none;
+    flex: 1;
+}
+
+#submit-btn {
+    background-color: #28a745; /* Green for submit */
+}
+
+ul {
+    text-align: left;
+    background: #f8f9fa;
+    padding: 15px 30px;
+    border-radius: 5px;
+}
+
+.hidden {
+    display: none !important;
+}
